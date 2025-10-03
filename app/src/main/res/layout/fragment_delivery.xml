@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+
+
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    tools:context=".DiningFragment">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="350dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_2">
+
+        </ImageView>
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/printaddress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="25dp"
+                android:textSize="15dp"
+                android:textStyle="bold">
+
+
+            </TextView>
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_gravity="center_horizontal"
+                android:layout_width="320dp"
+                android:layout_height="50dp"
+
+                android:layout_marginTop="40dp"
+                app:cardCornerRadius="20dp">
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginTop="8dp"
+                        android:src="@drawable/img_3">
+
+                    </ImageView>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginTop="5dp"
+                        android:text="Search"
+                        android:textSize="30dp">
+
+                    </TextView>
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginLeft="90dp"
+                        android:layout_marginTop="5dp"
+                        android:src="@drawable/img_5">
+
+                    </ImageView>
+
+                </LinearLayout>
+
+
+            </androidx.cardview.widget.CardView>
+
+
+            <LinearLayout
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60dp"
+                android:weightSum="3">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_margin="10dp"
+                    android:backgroundTint="@color/black"
+
+                    app:cardCornerRadius="20dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="#E53935"
+                        android:src="@drawable/img_6">
+
+                    </ImageView>
+
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_margin="10dp"
+                    android:backgroundTint="@color/black"
+                    app:cardCornerRadius="20dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="#E53935"
+                        android:src="@drawable/img_8">
+
+                    </ImageView>
+
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_margin="10dp"
+                    android:backgroundTint="@color/black"
+                    app:cardCornerRadius="20dp">
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="#E53935"
+                        android:src="@drawable/img_9">
+
+                    </ImageView>
+
+
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+    </androidx.cardview.widget.CardView>
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:id="@+id/recycle"
+        android:layout_height="wrap_content">
+
+    </androidx.recyclerview.widget.RecyclerView>
+   <HorizontalScrollView
+       android:layout_width="match_parent"
+       android:layout_height="90dp">
+       <LinearLayout
+           android:layout_width="match_parent"
+           android:padding="20dp"
+           android:layout_height="90dp">
+
+           <com.google.android.material.button.MaterialButton
+               android:id="@+id/btnone"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:backgroundTint="#E7F0ECEC"
+               android:text="Under ₹200"
+               android:textColor="@color/black"
+               android:textSize="15dp"
+               app:elevation="5dp"
+               app:shapeAppearance="?attr/shapeAppearanceSmallComponent"
+               app:strokeColor="#E9000000"
+               app:strokeWidth="1dp">
+
+           </com.google.android.material.button.MaterialButton>
+           <com.google.android.material.button.MaterialButton
+               android:layout_marginLeft="10dp"
+               android:layout_width="wrap_content"
+               android:textColor="@color/black"
+               android:textSize="15dp"
+               app:strokeWidth="1dp"
+               app:strokeColor="#E9000000"
+               android:text="Under 30 mins"
+               android:backgroundTint="#E7F0ECEC"
+               app:elevation="5dp"
+               app:shapeAppearance="?attr/shapeAppearanceSmallComponent"
+               android:layout_height="wrap_content">
+           </com.google.android.material.button.MaterialButton>
+           <com.google.android.material.button.MaterialButton
+               android:layout_marginLeft="10dp"
+               android:layout_width="wrap_content"
+               android:textColor="@color/black"
+               android:textSize="15dp"
+               app:strokeWidth="1dp"
+               app:strokeColor="#E9000000"
+               android:text="Schedule"
+               android:backgroundTint="#E7F0ECEC"
+               app:elevation="5dp"
+               app:shapeAppearance="?attr/shapeAppearanceSmallComponent"
+               android:layout_height="wrap_content">
+           </com.google.android.material.button.MaterialButton>
+           <com.google.android.material.button.MaterialButton
+               app:strokeWidth="1dp"
+               app:strokeColor="#E9000000"
+               android:layout_marginLeft="10dp"
+               android:layout_width="wrap_content"
+               android:textColor="@color/black"
+               android:textSize="15dp"
+               android:text="Great Offers"
+               android:backgroundTint="#E7F0ECEC"
+               app:elevation="5dp"
+               app:shapeAppearance="?attr/shapeAppearanceSmallComponent"
+               android:layout_height="wrap_content">
+           </com.google.android.material.button.MaterialButton>
+           <com.google.android.material.button.MaterialButton
+               app:strokeWidth="1dp"
+               app:strokeColor="#E9000000"
+               android:layout_marginLeft="10dp"
+               android:layout_width="wrap_content"
+               android:textColor="@color/black"
+               android:textSize="15dp"
+               android:text="Pure Veg"
+               android:backgroundTint="#E7F0ECEC"
+               app:elevation="5dp"
+               app:shapeAppearance="?attr/shapeAppearanceSmallComponent"
+               android:layout_height="wrap_content">
+           </com.google.android.material.button.MaterialButton>
+           <com.google.android.material.button.MaterialButton
+               app:strokeWidth="1dp"
+               app:strokeColor="#E9000000"
+               android:layout_marginLeft="10dp"
+               android:layout_width="wrap_content"
+               android:textColor="@color/black"
+               android:textSize="15dp"
+               android:text="Rating 4.0+"
+               android:backgroundTint="#E7F0ECEC"
+               app:elevation="5dp"
+               app:shapeAppearance="?attr/shapeAppearanceSmallComponent"
+               android:layout_height="wrap_content">
+           </com.google.android.material.button.MaterialButton>
+
+       </LinearLayout>
+
+   </HorizontalScrollView>
+
+
+
+</LinearLayout>

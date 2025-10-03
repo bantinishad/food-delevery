@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="#039BE5"
+    android:layout_height="match_parent"
+
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="Create Account"
+        android:textStyle="bold"
+        android:textSize="40dp">
+
+    </TextView>
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp">
+
+    </Space>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name"
+        android:textStyle="bold"
+        android:textSize="25dp">
+
+    </TextView>
+    <EditText
+        android:id="@+id/uname"
+        android:padding="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:hint="Name"
+        android:textSize="20dp"
+        
+        android:background="@drawable/shape">
+
+    </EditText>
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp">
+
+    </Space>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:textStyle="bold"
+        android:textSize="25dp">
+
+    </TextView>
+    <EditText
+        android:id="@+id/uemail"
+        android:padding="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textEmailAddress"
+        android:hint="Email"
+        android:textSize="20dp"
+
+        android:background="@drawable/shape">
+
+    </EditText>
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="10dp">
+
+    </Space>
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="10dp">
+
+    </Space>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Phone Number"
+        android:textStyle="bold"
+        android:textSize="25dp">
+
+    </TextView>
+    <EditText
+        android:id="@+id/unumber"
+        android:padding="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="phone number"
+        android:textSize="20dp"
+
+        android:background="@drawable/shape">
+
+    </EditText>
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp">
+
+    </Space>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Password"
+        android:inputType=""
+        android:textStyle="bold"
+        android:textSize="25dp">
+
+    </TextView>
+    <EditText
+        android:id="@+id/upassword"
+        android:padding="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberPassword"
+
+        android:hint="Password"
+        android:textSize="20dp"
+
+        android:background="@drawable/shape">
+
+    </EditText>
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp">
+
+    </Space>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Confurm Password"
+        android:textStyle="bold"
+        android:textSize="25dp">
+
+    </TextView>
+    <EditText
+        android:id="@+id/uconfurmpassword"
+        android:padding="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberPassword"
+        android:hint="ConfurmPassword"
+        android:textSize="20dp"
+
+        android:background="@drawable/shape">
+
+    </EditText>
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp">
+
+    </Space>
+    <Button
+        android:id="@+id/signup"
+        android:layout_width="wrap_content"
+        android:text="Sign Up"
+        android:textSize="30dp"
+        android:backgroundTint="#F4511E"
+        android:layout_gravity="center_horizontal"
+        android:layout_height="wrap_content">
+
+    </Button>
+
+</LinearLayout>
+
+</LinearLayout>

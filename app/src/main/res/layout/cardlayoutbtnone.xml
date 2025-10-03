@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_height="wrap_content">
+    <androidx.cardview.widget.CardView
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="5dp"
+        app:cardBackgroundColor="@color/white"
+        android:layout_height="400dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+
+                android:layout_height="200dp">
+                <com.denzcoskun.imageslider.ImageSlider
+                    android:id="@+id/image_slider"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    app:iss_auto_cycle="true"
+                    app:iss_period="2000"
+                    app:iss_delay="1000"
+                    app:iss_text_color="#0C2ADC"
+                    app:iss_text_align="CENTER"
+                    tools:ignore="MissingClass"/>
+
+            </androidx.cardview.widget.CardView>
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:orientation="horizontal"
+                android:layout_height="60dp">
+                <TextView
+                    android:id="@+id/textone"
+                    android:layout_marginLeft="8dp"
+                    android:layout_width="220dp"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    android:text="Shahi Angeethi Family Restaurant  Bar "
+                    android:layout_height="wrap_content">
+
+                </TextView>
+
+                <Button
+                    android:layout_marginTop="5dp"
+                    android:id="@+id/btnone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="15dp"
+                    android:text="4.4"
+                    app:icon="@drawable/img_10"
+                    app:iconSize="15dp"
+                    app:iconGravity="end"
+                    android:backgroundTint="#F4511E"
+
+
+
+                    app:shapeAppearance="?attr/shapeAppearanceSmallComponent">
+
+                </Button>
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+                <Button
+                    android:id="@+id/btntwo"
+                    android:layout_width="wrap_content"
+                    android:textColor="#8C8A8A"
+                    android:text="20-25 mins | 1.9Km"
+                    android:layout_height="40dp"
+                    app:icon="@drawable/img_11"
+                    app:backgroundTint="@android:color/transparent"
+                    app:iconTint="@color/black"
+                    app:iconGravity="start"
+                    >
+
+                </Button>
+                <Button
+                    android:layout_marginLeft="8dp"
+                    android:id="@+id/btnthree"
+                    android:backgroundTint="#B4B0B0"
+                    android:textColor="@color/black"
+                    android:layout_width="wrap_content"
+                    android:text="Frequently Reordered"
+                    android:layout_height="40dp"
+                    app:icon="@drawable/img_12"
+                    app:backgroundTint="@android:color/transparent"
+                    app:iconTint="#14DE1B"
+                    app:iconGravity="start"
+                    >
+
+                </Button>
+                <Button
+                    android:id="@+id/btnfour"
+                    android:textColor="#4E4E4E"
+                    android:layout_width="wrap_content"
+                    android:text="Flat 50% OFF"
+                    android:layout_height="40dp"
+                    app:icon="@drawable/img_14"
+
+                    app:backgroundTint="@android:color/transparent"
+                    app:iconTint="#1075CE"
+                    app:iconGravity="start"
+                    >
+
+                </Button>
+
+
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+</LinearLayout>
+
+<!-- <com.denzcoskun.imageslider.ImageSlider
+android:id="@+id/image_slider"
+android:layout_width="match_parent"
+android:layout_height="200dp"
+app:iss_auto_cycle="true"
+app:iss_period="1000"
+app:iss_text_color="#0C2ADC"
+app:iss_delay="1000"
+app:iss_text_align="CENTER"
+tools:ignore="MissingClass"
+    />
+-->
